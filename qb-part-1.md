@@ -270,4 +270,3 @@ effective_at
 policy_scope.scope_state
 
 scope_note
-
